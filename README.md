@@ -44,9 +44,9 @@ poll loop, which serves the page from a thread inside itself, and the war room.
 5. **A coding agent reading `draft/` directly** — the day-one path, still supported. Framed by
    `.claude/skills/draft-day/SKILL.md`.
 
-No queue, broker, worker pool, cache tier, schema, ORM or framework, and no IPC — the two
-running processes never address each other. One runtime dependency (PyYAML; plus the Anthropic
-SDK for briefs). State is rebuilt from scratch every 2s, so recovery is one cycle and
+No queue, broker, worker pool, cache tier, schema, ORM or web framework, and no IPC — the two
+running processes never address each other. One runtime dependency (PyYAML), plus Microsoft
+Agent Framework and its Anthropic provider as an optional extra for the briefs. State is rebuilt from scratch every 2s, so recovery is one cycle and
 deployment is copying files in.
 
 ### Heavy analysis offline, cheap application live
